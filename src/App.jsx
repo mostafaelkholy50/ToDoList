@@ -1,6 +1,6 @@
 import './App.css'
-import ToDoList from './components/ToDoList.jsx'
-import { TodoContext } from './context/TodoContext.jsx';
+import ToDoList from './components/ToDoList'
+import { TodoContext } from './context/TodoContext';
 import { useState } from 'react';
 import { v4 as id } from 'uuid';
 

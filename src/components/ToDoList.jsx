@@ -107,7 +107,7 @@ export default function ToDoList() {
                   fontSize: '1rem',
                 }}
                 onClick={addTask}
-                disabled ={!title.trim()} // تعطيل الزر إذا كان الحقل فارغاً 
+                disabled ={!title.trim()} // تعطيل الزر إذا كان الحقل فارغاً
               >
                 Add Task
               </Button>
