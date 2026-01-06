@@ -1,73 +1,108 @@
-# React + TypeScript + Vite
+# 📝 React ToDo App (Context API + MUI)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and interactive ToDo application built with **React**, using **Context API** for global state management and **Material UI (MUI)** for a clean, responsive UI.  
+Tasks are persisted using **localStorage**, ensuring data is saved even after page refresh.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- ➕ Add new tasks with validation
+- ✏️ Edit task title and details
+- ✅ Mark tasks as completed / pending
+- 🗑️ Delete tasks with confirmation dialog
+- 🔍 Filter tasks (All / Pending / Completed)
+- 💾 Persistent data using `localStorage`
+- 🎨 Modern UI built with Material UI
+- 🌍 Global state management using React Context API
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🧠 Concepts Used
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- React Hooks (`useState`, `useEffect`, `useContext`)
+- Context API for shared state
+- Conditional rendering
+- Controlled & uncontrolled inputs
+- Local Storage integration
+- Component-based architecture
+- UUID for unique task IDs
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+---
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 🗂️ Project Structure
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```
+src/
+│
+├── components/
+│   ├── ToDo.jsx
+│   └── ToDoList.jsx
+│
+├── context/
+│   └── TodoContext.jsx
+│
+├── App.jsx
+├── main.jsx
+└── App.css
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## ⚙️ Installation & Setup
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-username/react-todo-app.git
+   ```
+
+2. Navigate to the project directory:
+   ```bash
+   cd react-todo-app
+   ```
+
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+4. Run the project:
+   ```bash
+   npm run dev
+   ```
+
+---
+
+## 🧪 How It Works
+
+- Tasks are stored globally using `TodoContext`
+- Any update (add, edit, delete, toggle) updates:
+  - React state
+  - `localStorage`
+- On app load, tasks are fetched from `localStorage`
+- UI updates automatically based on task state and filters
+
+---
+
+## 🔮 Future Improvements
+
+- Add task due dates
+- Drag & drop task reordering
+- Search functionality
+- Dark / Light mode toggle
+- Backend integration (API)
+
+---
+
+## 👤 Author
+
+**Mostafa Ahmed Elkholy**  
+Junior Backend Developer (Laravel | React Basics)  
+📧 Email: mostafaelkholy4321@gmail.com  
+📍 Egypt
+
+---
+
+## 📄 License
+
+This project is open-source and available under the MIT License.
