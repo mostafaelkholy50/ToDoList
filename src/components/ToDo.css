@@ -1,0 +1,39 @@
+.iconButton {
+    width: 32px;
+    height: 32px;
+    border: 1px solid rgb(0, 0, 0) !important;
+    background-color: white !important;
+    transition: background-color 0.3s;
+}
+
+.iconButton.red:hover {
+    background-color: rgb(252, 144, 144) !important;
+}
+
+.iconButton.green:hover {
+    background-color: rgb(150, 250, 150) !important;
+}
+
+.iconButton.blue:hover {
+    background-color: rgb(109, 109, 255) !important;
+}
+
+div.Card {
+    /* أعلى specificity */
+    min-width: 275px !important;
+
+    color: white !important;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2) !important;
+    border-radius: 0px !important;
+    margin-bottom: 15px !important;
+
+   
+    /* باقي الاستايلات */
+}
+
+div.Card:hover {
+
+    padding: 20px 0 !important;
+    color: white !important;
+}
