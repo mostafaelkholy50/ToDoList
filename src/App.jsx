@@ -1,8 +1,12 @@
 import './App.css'
 import ToDoList from './components/ToDoList'
-import { TodoContext } from './context/TodoContext';
+import { ToastProvider } from './context/ToastContext';
 import { useState } from 'react';
 import { v4 as id } from 'uuid';
+import React from 'react';
+import Toast from './components/Toast';
+import  TodoProvider  from './context/TodoContext';
+
 
 const cardsData = [
   { id: id(), title: 'Task 1', details: 'Details of Task 1', completed: true },
@@ -11,11 +15,14 @@ const cardsData = [
 ];
 function App() {
   const [Cards, setCards] = useState(cardsData);
+
   return (
     <>
-    <TodoContext.Provider value={{Cards, setCards}}>
-      <ToDoList />
-    </TodoContext.Provider>
+      <TodoProvider>
+        <ToastProvider>
+          <ToDoList />
+        </ToastProvider>
+      </TodoProvider>
     </>
   )
 }
